@@ -1,0 +1,8 @@
+C:\Users\x\source\repos\turn based combat game\turn based combat game\bin\Debug\turn based combat game.exe.config
+C:\Users\x\source\repos\turn based combat game\turn based combat game\bin\Debug\turn based combat game.exe
+C:\Users\x\source\repos\turn based combat game\turn based combat game\bin\Debug\turn based combat game.pdb
+C:\Users\x\source\repos\turn based combat game\turn based combat game\obj\Debug\turn based combat game.csproj.AssemblyReference.cache
+C:\Users\x\source\repos\turn based combat game\turn based combat game\obj\Debug\turn based combat game.csproj.CoreCompileInputs.cache
+C:\Users\x\source\repos\turn based combat game\turn based combat game\obj\Debug\turn based combat game.exe
+C:\Users\x\source\repos\turn based combat game\turn based combat game\obj\Debug\turn based combat game.pdb
+C:\Users\x\source\repos\turn based combat game\turn based combat game\obj\Debug\turn based combat game.exe.config
